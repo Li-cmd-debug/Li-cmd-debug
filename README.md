@@ -1,4 +1,4 @@
-## Hi there 👋
+<img width="1889" height="892" alt="image" src="https://github.com/user-attachments/assets/8011b6c0-0b0d-406a-92a4-657ba47fa365" />## Hi there 👋
 
 <!--
 **Li-cmd-debug/Li-cmd-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Yibo Li
+
+Guangdong University of Technology
+
+Email: 3369592126@qq.com
+Research interests: computer vision, deep learning
