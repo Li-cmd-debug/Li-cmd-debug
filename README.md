@@ -1,4 +1,4 @@
-<img width="1889" height="892" alt="image" src="https://github.com/user-attachments/assets/8011b6c0-0b0d-406a-92a4-657ba47fa365" />## Hi there 👋
+## Hi there 👋
 
 <!--
 **Li-cmd-debug/Li-cmd-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
